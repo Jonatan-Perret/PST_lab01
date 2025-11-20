@@ -1,0 +1,41 @@
+---
+title: "report"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-location: left
+    code-fold: true
+    smooth-scroll: true
+---
+
+# Introduction
+
+Welcome to this report!\
+This is a clean and modern Quarto HTML template with a table of contents, a nice theme, and collapsible code blocks.
+
+------------------------------------------------------------------------
+
+# Analysis
+
+Write your content here.
+
+## Example Table
+
+Here’s a simple example table:
+
+| Item | Value |
+|------|-------|
+| A    | 10    |
+| B    | 42    |
+
+------------------------------------------------------------------------
+
+# Code Example
+
+``` python
+# Sample Python code block
+import math
+
+print("Pi is", math.pi)
+```

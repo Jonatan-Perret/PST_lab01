@@ -24,3 +24,8 @@
 *.csv
 *.tsv
 *.txt
+
+# Report
+report_files/
+report.html
+
