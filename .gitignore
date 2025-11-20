@@ -1,0 +1,26 @@
+# R history and data
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio project files
+.Rproj.user/
+*.Rproj
+
+# VS Code settings
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# R package build artifacts
+.Rcheck/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Other common
+*.csv
+*.tsv
+*.txt
